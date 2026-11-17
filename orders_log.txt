@@ -4,3 +4,4 @@ InvoiceID: 496633 | Date: 2026-11-17 18:10:35 | Customer:  | Staff: Aya Basheer 
 InvoiceID: 705199 | Date: 2026-11-17 18:33:27 | Customer:  | Staff: sama adnan | Type: Delivery | Payment: Mada | Items: {'butter croissant': 2, 'espresso': 6} | Total: SR 35.00
 InvoiceID: 402214 | Date: 2026-11-17 18:45:26 | Customer:  | Staff: sama adnan | Type: Delivery | Payment: Credit Card | Items: {'butter croissant': 1, 'espresso': 2, 'egg & cheese toast': 3} | Total: SR 34.50
 InvoiceID: 309678 | Date: 2026-11-17 18:56:20 | Customer:  | Staff: Haifa Abdullah | Type: Delivery | Payment: Mada | Items: {'butter croissant': 1} | Total: SR 13.50
+InvoiceID: 589774 | Date: 2026-11-17 19:35:07 | Customer: سما | Staff: Aya Basheer | Type: Delivery | Payment: Mada | Items: {'espresso': 1, 'spanish latte': 1, 'butter croissant': 1, 'cheesecake slice': 1, 'egg & cheese toast': 1, 'shakshuka': 1} | Total: SR 40.50
