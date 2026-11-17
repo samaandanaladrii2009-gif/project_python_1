@@ -1,0 +1,6 @@
+InvoiceID: 591323 | Date: 2026-11-17 08:35:03 | Customer: Guest | Staff: Haifa Abdullah | Type: Delivery | Payment: Cash | Items: {'espresso': 1, 'egg & cheese toast': 2} | Total: SR 23.00
+InvoiceID: 917333 | Date: 2026-11-17 11:34:23 | Customer: Guest | Staff: Aya Bashir | Type: Pickup | Payment: Cash | Items: {'espresso': 99} | Total: SR 282.15
+InvoiceID: 496633 | Date: 2026-11-17 18:10:35 | Customer:  | Staff: Aya Basheer | Type: Pickup | Payment: Cash | Items: {'butter croissant': 2, 'iced latte': 3} | Total: SR 21.25
+InvoiceID: 705199 | Date: 2026-11-17 18:33:27 | Customer:  | Staff: sama adnan | Type: Delivery | Payment: Mada | Items: {'butter croissant': 2, 'espresso': 6} | Total: SR 35.00
+InvoiceID: 402214 | Date: 2026-11-17 18:45:26 | Customer:  | Staff: sama adnan | Type: Delivery | Payment: Credit Card | Items: {'butter croissant': 1, 'espresso': 2, 'egg & cheese toast': 3} | Total: SR 34.50
+InvoiceID: 309678 | Date: 2026-11-17 18:56:20 | Customer:  | Staff: Haifa Abdullah | Type: Delivery | Payment: Mada | Items: {'butter croissant': 1} | Total: SR 13.50
