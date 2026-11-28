@@ -17,7 +17,7 @@ def data_for_ueser():
         the_namber_phone = input("Enter a phone number here, ensuring it consists of 10 digits: \n")
         
         # استخدام str() لضمان عمل دالة الطول بدون أخطاء
-        if len(str(the_namber_phone)) != 10:
+        if not the_namber_phone.isdigit():
             print("Error: The phone number must consist of exactly 10 digits! Please try again.\n")
         else:
             break  # الخروج من الحلقة إذا كان رقم الهاتف 10 أرقام تماماً
