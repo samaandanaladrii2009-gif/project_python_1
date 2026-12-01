@@ -153,11 +153,12 @@ def run_order():
                 print(f"- {item}: {qty}")
             print("=============================")
     
-            cancel_choice = input('\nDo you want to modify your order?\n'
-                                  ' Type "cancel" or 1 to remove an item ,\n'
-                                  ' "change qty" or 2 to update quantity,\n'
-                                  ' "cancel all" or 3 to cancel the whole order,\n'
-                                  ' or "confirm"or 4 to finish: ').strip().lower()
+            cancel_choice = input("\nDo you want to modify your order?\n"
+    "  1. 'cancel'     -> Remove an item\n"
+    "  2. 'change qty' -> Update quantity\n"
+    "  3. 'cancel all' -> Cancel the whole order\n"
+    "  4. 'confirm'    -> Finish and confirm order\n"
+    "Enter your choice (1-4 or option name): ").strip().lower()
     
             # أ) حذف صنف محدد بالكامل
             if cancel_choice == "cancel" or cancel_choice=="1":
