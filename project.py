@@ -4,11 +4,8 @@ from reports import  check_staff_and_show_report
 from datetime import datetime
 from the_data_bakerySAH import*
 
-# حراس من الاخطاء البرمجيه للبرنامج 
-try:
-    # استدعاء داله من ملف بيانات المستخدم 
-    data_for_ueser()
-    #قائمه المينو 
+def run_order():
+    # كل عملية الطلب داخل هذي الدالة، فنقدر نعيد تشغيلها بدون ما نعيد التسجيل
     menu = {
         # 1. Drinks Menu
         "Drinks Menu": {
@@ -40,7 +37,7 @@ try:
             "Shakshuka": 8.00
         }
     }
-    # شعار المخبز 
+
     print("""
     
                 ░░░░░░░░░░░░░▐░░░░░█░░░█░░░▄░░░░░░░
@@ -56,7 +53,7 @@ try:
                 ░░░▀▄▄▄▄▄▄▄▄█░░░░░░░░░░░░░░░░░░░░░░  
     
      """)
-    # رساله ترحيب 
+    
     print("   .. ｡｡◦◦｡。◦ﾟ·🎀 ßαƙҽɾყ 𝓢𝓐𝓗  🎀 ·ﾟ◦｡｡◦◦｡。..   ")
     print("─────❅──────────❅──────────❅──────────❅───── \n")
     
@@ -64,7 +61,7 @@ try:
     for category_name, items_dict in menu.items():
         print(f"📌 {category_name}:")
         print("-" * 35)
-        #35 تدل على تكرار الطباعه للرمز -
+
         
         for item_name, price in items_dict.items():
             #  و مسافه محدده التأكد من طباعة اسم الصنف والسعر الرقمي بشكل صحيح
@@ -73,7 +70,7 @@ try:
         print()
     print("─────❅──────────❅──────────❅──────────❅───── \n")
 
-   # تعريف داله مرحله الطلب و استعدئها 
+
 
     def the_user_order(menu_dict):
         # استخراج جميع أسماء الأغذية والمشروبات من المنيو المتداخل وتحويلها إلى أحرف صغيرة للمقارنة الدقيقة
@@ -342,7 +339,7 @@ try:
         print("\n===== Customer Feedback =====")
         
         while True:
-            #تقيم من 5 نجوم 
+            
             try:
                 rating = int(input("Rate your experience (1-5 stars): "))
     
@@ -372,16 +369,39 @@ try:
                 except ValueError:
                     print("Invalid input! Please enter a number.")
 
-    check_staff_and_show_report()
-   
+
+# ===================== التشغيل الرئيسي =====================
+# 1) تسجيل بيانات المستخدم مرة واحدة فقط (وتنحفظ كما هي)
+try:
+    data_for_ueser()
 except KeyboardInterrupt:
-    # صمام أمان لو ضغطتِ Ctrl + C في أي لحظة
-    print("\n\n Program interrupted by user (Ctrl+C). Exiting safely... Goodbye! 👋")
+    print("\n\n Registration interrupted. Goodbye! 👋")
+    raise SystemExit
 
-except EOFError:
-    # صمام أمان لو انقطع الإدخال
-    print("\n\n Input stream ended unexpectedly. Exiting safely... 👋")
+# 2) عملية الطلب تنعاد مع أي خطأ أو ضغطة Ctrl+C، بدون ما نطلب البيانات من جديد
+failures = 0  # عدّاد الأخطاء المتتالية، عشان ما ندخل في دوران لا نهائي لو الخطأ يتكرر دايمًا
+while True:
+    try:
+        run_order()
+        failures = 0
+        again = input("\nWould you like to place another order? (yes/no): ").strip().lower()
+        if again not in ("yes", "y"):
+            break
+    except KeyboardInterrupt:
+        print("\n\n⚠️ Ctrl+C was pressed - no problem! Your data is saved. Restarting your order... 🔄\n")
+    except EOFError:
+        print("\n\n Input stream ended unexpectedly. Exiting safely... 👋")
+        raise SystemExit
+    except Exception as e:
+        failures += 1
+        print(f"\n⚠️ An unexpected error occurred: {e}")
+        if failures >= 3:
+            print("The same problem keeps happening, so the program will stop now. Please restart it. 👋")
+            break
+        print("Your data is saved. Restarting your order... 🔄\n")
 
-except Exception as e:
-    # أي خطأ برمجي غير متوقع
-    print(f"\n⚠️ An unexpected error occurred: {e}") 
+# 3) تقرير الموظفين مرة وحدة في النهاية
+try:
+    check_staff_and_show_report()
+except KeyboardInterrupt:
+    print("\n\n Goodbye! 👋")
