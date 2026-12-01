@@ -4,8 +4,11 @@ from reports import  check_staff_and_show_report
 from datetime import datetime
 from the_data_bakerySAH import*
 
+# حراس من الاخطاء البرمجيه للبرنامج 
 try:
+    # استعاء داله من ملف بيانات المستخدم 
     data_for_ueser()
+    #قائمه المينو 
     menu = {
         # 1. Drinks Menu
         "Drinks Menu": {
@@ -37,6 +40,7 @@ try:
             "Shakshuka": 8.00
         }
     }
+    # شعار المخبز 
     print("""
     
                 ░░░░░░░░░░░░░▐░░░░░█░░░█░░░▄░░░░░░░
@@ -52,6 +56,7 @@ try:
                 ░░░▀▄▄▄▄▄▄▄▄█░░░░░░░░░░░░░░░░░░░░░░  
     
      """)
+    # رساله ترحيب 
     print("   .. ｡｡◦◦｡。◦ﾟ·🎀 ßαƙҽɾყ 𝓢𝓐𝓗  🎀 ·ﾟ◦｡｡◦◦｡。..   ")
     print("─────❅──────────❅──────────❅──────────❅───── \n")
     
@@ -59,6 +64,7 @@ try:
     for category_name, items_dict in menu.items():
         print(f"📌 {category_name}:")
         print("-" * 35)
+        #35 تدل على تكرار الطباعه للرمز -
         
         for item_name, price in items_dict.items():
             #  و مسافه محدده التأكد من طباعة اسم الصنف والسعر الرقمي بشكل صحيح
@@ -67,7 +73,7 @@ try:
         print()
     print("─────❅──────────❅──────────❅──────────❅───── \n")
 
-
+   # تعريف داله مرحله الطلب و استعدئها 
 
     def the_user_order(menu_dict):
         # استخراج جميع أسماء الأغذية والمشروبات من المنيو المتداخل وتحويلها إلى أحرف صغيرة للمقارنة الدقيقة
@@ -336,6 +342,7 @@ try:
         print("\n===== Customer Feedback =====")
         
         while True:
+            #تقيم من 5 نجوم 
             try:
                 rating = int(input("Rate your experience (1-5 stars): "))
     
