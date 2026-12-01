@@ -20,7 +20,7 @@ def check_staff_and_show_report():
         print("\n--- Select Your Staff Name ---")
         
         staff_list = [
-            assigned_staff_name,   # الموظف الأساسي
+            "Sama Adnan",   # الموضف الاول
             "Haifa Abdullah",         # موظف 2
             "Aya Basheer"         # موظف 3
         ]

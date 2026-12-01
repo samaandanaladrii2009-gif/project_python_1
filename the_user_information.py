@@ -32,6 +32,7 @@ def data_for_ueser():
     print(f""" 
      𝕎𝕖𝕝𝕔𝕠𝕞𝕖  {the_name } 𝕥𝕠 𝕠𝕦𝕣 𝕝𝕚𝕥𝕥𝕝𝕖 𝕓𝕒𝕜𝕖𝕣𝕪❕ ℂ𝕠𝕞𝕖 𝕒𝕟𝕕 𝕖𝕟𝕛𝕠𝕪 𝕠𝕦𝕣 𝕗𝕚𝕟𝕖𝕤𝕥 𝕠𝕗𝕗𝕖𝕣𝕚𝕟𝕘𝕤—𝕥𝕣𝕖𝕒𝕥 𝕪𝕠𝕦𝕣𝕤𝕖𝕝𝕗❕""")
 
+  #ملف لحفظ جميع البيانات لاخر العلمات التسويقه و العمل بيها ك تقرير 
     with open("the_user_data.txt", "a", encoding="utf-8") as f:
     
         f.write(f"\n{the_name}\n")
@@ -40,6 +41,7 @@ def data_for_ueser():
         f.write(f"{the_location}\n")
         f.write("========================================\n")
 
+ # ملف موقت لاخر علميت طلب و يتم استعملها في استعدء البيانات و طباعتها في الفاتوره 
     with open("the_user_w_data.txt", "w", encoding="utf-8") as f:
         
             f.write(f"\n{the_name}\n")
