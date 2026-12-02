@@ -101,9 +101,13 @@ def run_order():
                 break
     
             print(f"\nWe regret that these items {invalid_items} are not on the menu.")
-            change_the_order = input('If you wish to change a request, type "yes"; to delete a request, type "delete"; to cancel all, type "delete requests": ').strip().lower()
+            change_the_order = input("\nSome items are not on the menu. What would you like to do?\n"
+    "  1. 'yes'             -> Change an item\n"
+    "  2. 'delete'          -> Delete an item\n"
+    "  3. 'delete requests' -> Cancel all requests\n"
+    "Enter your choice: ").strip().lower()
     
-            if change_the_order == "yes":
+            if change_the_order == "yes" or change_the_order=="1":
                 old_item = input("Which item do you want to change? write its name: ").strip().lower()
                 if old_item in items:
                     new_item = input("Write your new request to replace the old one: ").strip().lower()
@@ -112,7 +116,7 @@ def run_order():
                 else:
                     print("That item is not in your current order list.")
     
-            elif change_the_order == "delete":
+            elif change_the_order == "delete" or change_the_order=="2":
                 item_to_delete = input("Which request do you want to delete? ").strip().lower()
                 if item_to_delete in items:
                     items.remove(item_to_delete)
@@ -120,7 +124,7 @@ def run_order():
                 else:
                     print("Item not found in your orders.")
     
-            elif change_the_order == "delete requests":
+            elif change_the_order == "delete requests" or change_the_order=="3":
                 items.clear()
                 print("All your requests have been canceled.")
                 return {}
@@ -387,6 +391,7 @@ while True:
         failures = 0
         again = input("\nWould you like to place another order? (yes/no): ").strip().lower()
         if again not in ("yes", "y"):
+            print("\nYou have exited the program successfully. Thank you for visiting Bakery SAH! 👋")
             break
     except KeyboardInterrupt:
         print("\n\n⚠️ Ctrl+C was pressed - no problem! Your data is saved. Restarting your order... 🔄\n")
