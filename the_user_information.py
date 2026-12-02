@@ -13,15 +13,16 @@ def data_for_ueser():
     the_location = input("Enter your location: \n")
     # 2. حلقة التحقق من رقم الهاتف (الإدخال أصبح داخل الحلقة لضمان التكرار عند الخطأ)
     while True:
-        
-        the_namber_phone = input("Enter a phone number here, ensuring it consists of 10 digits: \n")
-        
-        # استخدام str() لضمان عمل دالة الطول بدون أخطاء
-        if not the_namber_phone.isdigit():
-            print("Error: The phone number must consist of exactly 10 digits! Please try again.\n")
+        the_namber_phone = input("Enter a phone number here, ensuring it consists of 10 digits: \n").strip()
+
+        if not (the_namber_phone.isascii() and the_namber_phone.isdigit()):
+            print("Error: Please enter numbers only, without letters or symbols. Please try again.\n")
+        elif len(the_namber_phone) < 10:
+            print("Error: The number is too short. It must be exactly 10 digits. Please re-enter it.\n")
+        elif len(the_namber_phone) > 10:
+            print("Error: The number is too long. It must be exactly 10 digits. Please re-enter it.\n")
         else:
-            break  # الخروج من الحلقة إذا كان رقم الهاتف 10 أرقام تماماً
-    # 3. طباعة جميع البيانات المدخلة بعد التأكد من صحتها
+            break
     print("\n⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘")
     print(f" Name     : {the_name}")
     print(f" Email    : {the_emil}")
