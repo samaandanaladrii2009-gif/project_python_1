@@ -3,7 +3,7 @@
 import os
 import difflib 
 # difflib للمقارنه بين الاسماء و رقم الايدي
-from the_data_bakerySAH import assigned_staff_name, staff_members
+from the_data_bakerySAH import  staff_members
 
 #لحساسيه الاسماء خاصه في اسم ايه بشير 
 def normalize_staff_name(raw_name):
