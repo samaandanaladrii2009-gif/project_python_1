@@ -4,8 +4,7 @@ import os
 import difflib
 from the_data_bakerySAH import assigned_staff_name, staff_members
 
-# توحيد اسم الموظف: يطابق الاسم مع قائمة الموظفين (بدون حساسية لحالة الأحرف)
-# ويصحح الأخطاء الإملائية البسيطة مثل Aya Bashir -> Aya Basheer
+
 def normalize_staff_name(raw_name):
     clean = " ".join(raw_name.split())          # يشيل المسافات الزايدة
     lower_map = {n.lower(): n for n in staff_members}
