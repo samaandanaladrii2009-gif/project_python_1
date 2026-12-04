@@ -1,9 +1,35 @@
 def data_for_ueser():
+    # حلقة التحقق من الاسم: حروف ومسافات فقط (بدون أرقام أو رموز)
+    while True:
+        the_name = input("Please write your full name here (letters only): \n").strip()
+
+        if the_name == "":
+            print("Error: the name cannot be empty! Please try again.\n")
+        elif not all(ch.isalpha() or ch == " " for ch in the_name):
+            print("Error: the name must contain letters only (no numbers or symbols)! Please try again.\n")
+        else:
+            break
+
+    #         2) ch.isalpha()
+    # ترجع True لو الحرف حرف (عربي أو إنجليزي)، وترجع False لو رقم أو رمز.
+
+    #     ) for ch in the_name
+    # يمر على الاسم حرف حرف. ch هو الحرف اللي واقف عليه الحين (من كلمة character).
+    # مثلًا لو الاسم sama، يفحص: s ثم a ثم m ثم a.
     
-    the_name = input("Please write your full name here: \n") 
+    # "a".isalpha() ترجع True
+    # "5".isalpha() ترجع False
+    # "!".isalpha() ترجع False
+    
+    # 3) or ch == " "
+    # معناها: أو الحرف مسافة. بدونها Sama Ali ينرفض لأن المسافة ليست حرف.
+    
+    # 4) all(...)
+    # ترجع True فقط لو كل الحروف اجتازت الشرط، ولو حرف واحد فشل ترجع False.
+    
     # 1. حلقة التحقق من البريد الإلكتروني (الإدخال أصبح داخل الحلقة)
     while True:
-          
+
         the_emil = input("Enter your email here, ensuring it ends with .com : \n")
         if the_emil.endswith("@gmail.com") or the_emil.endswith("@outlook.com") or the_emil.endswith("@hotmail.com") or the_emil.endswith("@yahoo.com") or the_emil.endswith("@icloud.com"):
             break  # الخروج من الحلقة إذا كان صحيحاً

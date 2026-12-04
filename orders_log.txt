@@ -9,3 +9,7 @@ InvoiceID: 568051 | Date: 2026-11-28 14:10:30 | Customer: سما | Staff: Haifa 
 InvoiceID: 498950 | Date: 2026-11-28 14:14:17 | Customer:  | Staff: Haifa Abdullah | Type: Delivery | Payment: Cash | Items: {'club sandwich': 2, 'espresso': 1} | Total: SR 28.00
 InvoiceID: 783008 | Date: 2026-12-01 21:04:53 | Customer:  | Staff: Aya Basheer | Type: Delivery | Payment: Mada | Items: {'avocado toast': 3} | Total: SR 31.00
 InvoiceID: 425679 | Date: 2026-12-01 21:06:20 | Customer:  | Staff: Aya Basheer | Type: Pickup | Payment: Mada | Items: {'iced latte': 1} | Total: SR 4.75
+InvoiceID: 670829 | Date: 2026-12-04 12:59:33 | Customer:  | Staff: Haifa Abdullah | Type: Pickup | Payment: Cash | Items: {'espresso': 1, 'halloumi panini': 2, 'butter croissant': 1} | Total: SR 19.50
+InvoiceID: 743995 | Date: 2026-12-04 13:11:22 | Customer:  | Staff: Haifa Abdullah | Type: Delivery | Payment: Mada | Items: {'butter croissant': 1} | Total: SR 13.50
+InvoiceID: 244815 | Date: 2026-12-04 13:12:06 | Customer:  | Staff: Haifa Abdullah | Type: Pickup | Payment: Credit Card | Items: {'espresso': 3} | Total: SR 9.00
+InvoiceID: 922668 | Date: 2026-12-04 14:20:44 | Customer:  | Staff: sama adnan | Type: Pickup | Payment: Credit Card | Items: {'espresso': 3} | Total: SR 9.00
