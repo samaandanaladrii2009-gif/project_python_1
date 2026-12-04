@@ -4,7 +4,7 @@ import os
 import difflib
 from the_data_bakerySAH import assigned_staff_name, staff_members
 
-
+#لحساسيه الاسماء خاصه في اسم ايه بشير 
 def normalize_staff_name(raw_name):
     clean = " ".join(raw_name.split())          # يشيل المسافات الزايدة
     lower_map = {n.lower(): n for n in staff_members}
