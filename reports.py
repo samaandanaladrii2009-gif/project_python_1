@@ -1,7 +1,8 @@
 # كلمة import os هي أمر في لغة 
 # بايثون يُستخدم لاستيراد مكتبة مدمجة تسمى os (اختصار لـ Operating System - نظام التشغيل).
 import os
-import difflib
+import difflib 
+# difflib للمقارنه بين الاسماء و رقم الايدي
 from the_data_bakerySAH import assigned_staff_name, staff_members
 
 #لحساسيه الاسماء خاصه في اسم ايه بشير 
